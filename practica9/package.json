@@ -1,0 +1,14 @@
+{
+  "name": "practica9",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/app.js",
+  "type": "module", 
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node src/test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
